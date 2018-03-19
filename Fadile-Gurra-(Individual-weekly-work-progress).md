@@ -1,0 +1,2 @@
+Firstly the main task of our project was to decide about the topic.We decided our topic to be restaurant management system,a web application that manages the activity within a restaurant. Erisa was chosen as the team leader and we start to divide the tasks.
+As a member of group my task was about giving ideas about the project and to do the population of the database.
