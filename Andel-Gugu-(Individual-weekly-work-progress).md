@@ -1,4 +1,5 @@
 FIRST AND SECOND WEEK:
+
 As the first week of the final project, our group's main task was to choose an appropriate 
 
 topic. The chosen topic was "Restaurant Management System", a web application used by the 
