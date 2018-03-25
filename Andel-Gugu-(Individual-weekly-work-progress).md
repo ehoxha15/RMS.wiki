@@ -5,5 +5,8 @@ We arranged a meeting with a restaurant's manager, in Tirana. Two days later, me
 Another task was having an idea on how the pages would look. I was assigned admin's, accountant's and ordering page.
 
 
+
+
 14/03/2018
+
 As the first week of the final project, our group's main task was to choose an appropriate topic. The chosen topic was "Restaurant Management System", a web application used by the restaurant itself. We started working on it immediately. As a member of the group, my first task was helping developing a structure of the restaurant's database, after being explained by Erisa the way the restaurant worked (staff, organization, etc). The whole database is a collection of 8 tables and join tables, which will store all the information and help manage it in the most efficient way. 
