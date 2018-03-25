@@ -1,5 +1,9 @@
-FIRST AND SECOND WEEK:
+21/03/2018
+We arranged a meeting with a restaurant's manager, in Tirana. Two days later, me and the rest of the team met him. We discussed mainly about the issues the restaurant is facing, lack of a useful tool to manage the restaurant and all the processes in an efficient way. He looked quite enthusiastic when we introduced our idea and helped us have a better understanding on how things work in a restaurant. 
+Another task was having an idea on how the pages would look. I was assigned admin's, accountant's and ordering page.
 
+
+14/03/2018
 As the first week of the final project, our group's main task was to choose an appropriate 
 
 topic. The chosen topic was "Restaurant Management System", a web application used by the 
