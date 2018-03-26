@@ -1,4 +1,5 @@
 **21.03.2018**
+
 On this day we had a meeting at Epoka library as we had decided from the last meeting. In this meeting everyone presented the work he/she had done for the application. After that we decided to meet a manager from a restaurant in Tirana.
 
 23.03.2018
