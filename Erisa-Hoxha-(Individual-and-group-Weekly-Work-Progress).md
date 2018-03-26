@@ -1,3 +1,11 @@
+**21.03.2018**
+On this day we had a meeting at Epoka library as we had decided from the last meeting. In this meeting everyone presented the work he/she had done for the application. After that we decided to meet a manager from a restaurant in Tirana.
+
+23.03.2018
+On this day we had a meeting with the manager of a restaurant here in Tirana. The manager explained to us the activities of a restaurant, his collaboration with his workers, how he manages to get the suppliers in time in order to keep the clients satisfied. One interesting topic he mentioned in this meeting was about clients, how we should always try to fulfill every request of them. After the meeting we had a clearer idea of what we are going to do with the application.
+We also did some improvements in the database. 
+
+
 **First and second week progress:**
 
 During this time we had an important meeting at canteen where we decided what the project will be about. We all agreed on developing a web-based application of a restaurant called "Restaurant Management System". We started discussing how the project is going to look, what facilities it should provide and what programming languages we should use.  
