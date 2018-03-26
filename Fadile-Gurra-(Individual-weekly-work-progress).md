@@ -1,4 +1,5 @@
 23/03/2018
+
   The task of this week was to do something concrete with the restaurant  and we decided to met a manager of restaurant in Tirana to understand how  a restaurant work. He told us everything that had to do with the restaurant and how to manage it.After it we did some changes in database and also we repopulate it again with the changes. Another thing that we discussed was about pages how they will look. I was assigned the main page .
 
 
