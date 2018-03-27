@@ -1,3 +1,18 @@
+
+21/03/2018
+
+Third week:
+
+For the third week we met a restaurant manager and discussed about details of our project
+
+how it will look like and what is important to take in consideration.
+
+I looked for the menu of the food that we will use to populate databases and
+
+ we also discussed about details of equippments and how we will manage the resources.
+
+14/03/2018
+
 FIRST AND SECOND WEEK:
 
 On the first week of the project we discussed and decided as a team that our project's topic would be 
