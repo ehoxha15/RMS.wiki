@@ -4,7 +4,7 @@ My individual task given this week was:
 
 - analysis of the restaurant processes and how they are linked with each other
 
-- Identifying the functional requirements of our software and some other non-functional requirements.
+- Identifying the functional requirements of our software.
 
 
 21/03/2018
