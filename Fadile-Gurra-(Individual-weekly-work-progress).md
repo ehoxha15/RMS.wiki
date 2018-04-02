@@ -1,3 +1,17 @@
+28/03/2018
+
+During this week we had to finish a part of the documentation of restaurant management system.So we divided the pages that belongs to everyone 
+My  individual task assigned was :
+1)Project overwied 
+2) Purpose and scope of this specification
+3)Product and sevice description 
+4)Standards compliance 
+
+
+
+
+
+
 21/03/2018
 
   The task of this week was to do something concrete with the restaurant  and we decided to met a manager of restaurant in Tirana to understand how  a restaurant work. He told us everything that had to do with the restaurant and how to manage it.After it we did some changes in database and also we repopulate it again with the changes. Another thing that we discussed was about pages how they will look. I was assigned the main page .
