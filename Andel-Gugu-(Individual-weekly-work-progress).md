@@ -1,3 +1,12 @@
+28/03/2018
+
+My individual task given this week was:
+
+- analysis of the restaurant processes and how they are linked with each other
+
+- Identifying the functional requirements of our software and some other non-functional requirements.
+
+
 21/03/2018
 
 We arranged a meeting with a restaurant's manager, in Tirana. Two days later, me and the rest of the team met him. We discussed mainly about the issues the restaurant is facing, lack of a useful tool to manage the restaurant and all the processes in an efficient way. He looked quite enthusiastic when we introduced our idea and helped us have a better understanding on how things work in a restaurant. 
