@@ -1,3 +1,30 @@
+28/03/2018
+
+For this week we had to complete a part of documentation of our project.
+My individual task given this week was:
+
+Identifying and analysing the Nonfunctional requirements for this software.
+NON FUNCTIONAL REQUIREMENTS 
+ Product Requirements 
+1) User Interface Requirements 
+2) Learnability 
+3) Acessability 
+4) Memorability 
+5) Performance 
+6) Capacity 
+Organizational Requirements
+1) Availability 
+2) Latency 
+3) Monitoring 
+4) Maintainance 
+6) Operations 
+External Requirements 
+1) SECURITY 
+2) Protection 
+3) Authorization and Authentication
+
+
+
 
 21/03/2018
 
