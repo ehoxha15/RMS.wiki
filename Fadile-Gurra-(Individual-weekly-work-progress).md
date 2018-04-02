@@ -2,9 +2,13 @@
 
 During this week we had to finish a part of the documentation of restaurant management system.So we divided the pages that belongs to everyone 
 My  individual task assigned was :
-1)Project overwied 
+
+1)Project overview
+ 
 2) Purpose and scope of this specification
-3)Product and sevice description 
+
+3)Product and service description 
+
 4)Standards compliance 
 
 
