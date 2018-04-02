@@ -5,11 +5,13 @@ My  individual task assigned was :
 
 1)Project overview
  
-2) Purpose and scope of this specification
+2)Purpose and scope of this specification
 
 3)Product and service description 
 
 4)Standards compliance 
+
+
 
 
 
