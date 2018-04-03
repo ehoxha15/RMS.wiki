@@ -1,3 +1,39 @@
+**28.03.2018**
+During this week, together as a group we designed the application, how each page is going to look. We all agreed on the schemes uploaded in the schemes folder.
+
+Another important task we had for this week the completing the documentation. The documentation consists of filling the requirement template delivered to all of us. As a team leader I decided to separate the work to all the members of the group as below:
+
+	Erisa Hoxha
+2.1	PRODUCT CONTEXT	3 
+2.2	USER CHARACTERISTICS	3 
+3.2.7	Data Management	8 
+3.2.9	Portability	8 
+
+	Andel Gugu
+3.	REQUIREMENTS	4	  
+3.1	FUNCTIONAL REQUIREMENTS	5
+3.2.10	Other Non-Functional Requirements	9
+
+	Gerta Shllaku
+2.5	DEPENDENCIES	4            
+3.2	NON-FUNCTIONAL REQUIREMENTS	5
+3.2.1	User Interface Requirements	5
+3.2.2	Usability	5 
+3.2.3	Performance	6 
+3.2.6	Security	8 
+
+	Melba Hysa
+2.3	ASSUMPTIONS	3
+2.4	CONSTRAINTS	3
+3.2.4	Manageability/Maintainability	6
+
+	Fadile Gurra
+1.	EXECUTIVE SUMMARY	3 
+1.1	PROJECT OVERVIEW	3 
+1.2	PURPOSE AND SCOPE OF THIS SPECIFICATION	3
+2.	PRODUCT/SERVICE DESCRIPTION	3 
+3.2.8	Standards Compliance	8
+
 **21.03.2018**
 
 On this day we had a meeting at Epoka library as we had decided from the last meeting. In this meeting everyone presented the work he/she had done for the application. After that we decided to meet a manager from a restaurant in Tirana.
