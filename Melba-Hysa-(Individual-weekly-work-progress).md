@@ -1,3 +1,15 @@
+28/03/2018
+
+During this week I was the recorder of the week’s meeting. I was very attentive, and I tried to capture everything and write it in the report.
+
+In the spirit of writing the requirement specifications I was given the task to write:
+1.	The assumptions
+2.	Constraints 
+3.	Manageability/maintainability 
+4.	System interface/integration
+
+I managed to successfully fulfill my tasks for the week.
+
 21/03/2018
 
 The task of this week was to understand the way a restaurant is managed. We met a manager of a restaurant in Tirana and asked him many questions. After the meeting with him I was assigned to repopulate some tables in the database. Another task I was assigned by the group is learning jquery mobile.
