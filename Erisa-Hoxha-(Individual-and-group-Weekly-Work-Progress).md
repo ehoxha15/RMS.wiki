@@ -4,9 +4,13 @@ During this week, together as a group we designed the application, how each page
 Another important task we had for this week the completing the documentation. The documentation consists of filling the requirement template delivered to all of us. As a team leader I decided to separate the work to all the members of the group as below:
 
 Erisa Hoxha
+
 2.1	PRODUCT CONTEXT	3 
-2.2	USER CHARACTERISTICS	3 
+
+2.2	USER CHARACTERISTICS	3
+ 
 3.2.7	Data Management	8 
+
 3.2.9	Portability	8 
 
 Andel Gugu
