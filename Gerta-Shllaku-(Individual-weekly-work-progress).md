@@ -4,6 +4,7 @@ For this week we had to complete a part of documentation of our project.
 My individual task given this week was:
 
 Identifying and analysing mainly the Nonfunctional requirements for this software.
+
 2.5	DEPENDENCIES
 
 3.2	NON-FUNCTIONAL REQUIREMENTS
