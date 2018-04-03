@@ -3,18 +3,18 @@ During this week, together as a group we designed the application, how each page
 
 Another important task we had for this week the completing the documentation. The documentation consists of filling the requirement template delivered to all of us. As a team leader I decided to separate the work to all the members of the group as below:
 
-	Erisa Hoxha
+Erisa Hoxha
 2.1	PRODUCT CONTEXT	3 
 2.2	USER CHARACTERISTICS	3 
 3.2.7	Data Management	8 
 3.2.9	Portability	8 
 
-	Andel Gugu
+Andel Gugu
 3.	REQUIREMENTS	4	  
 3.1	FUNCTIONAL REQUIREMENTS	5
 3.2.10	Other Non-Functional Requirements	9
 
-	Gerta Shllaku
+Gerta Shllaku
 2.5	DEPENDENCIES	4            
 3.2	NON-FUNCTIONAL REQUIREMENTS	5
 3.2.1	User Interface Requirements	5
@@ -22,12 +22,12 @@ Another important task we had for this week the completing the documentation. Th
 3.2.3	Performance	6 
 3.2.6	Security	8 
 
-	Melba Hysa
+Melba Hysa
 2.3	ASSUMPTIONS	3
 2.4	CONSTRAINTS	3
 3.2.4	Manageability/Maintainability	6
 
-	Fadile Gurra
+Fadile Gurra
 1.	EXECUTIVE SUMMARY	3 
 1.1	PROJECT OVERVIEW	3 
 1.2	PURPOSE AND SCOPE OF THIS SPECIFICATION	3
