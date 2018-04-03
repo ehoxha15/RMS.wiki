@@ -14,28 +14,46 @@ Erisa Hoxha
 3.2.9	Portability	8 
 
 Andel Gugu
-3.	REQUIREMENTS	4	  
+
+3.	REQUIREMENTS	4
+	  
 3.1	FUNCTIONAL REQUIREMENTS	5
+
 3.2.10	Other Non-Functional Requirements	9
 
+
 Gerta Shllaku
+
 2.5	DEPENDENCIES	4            
+
 3.2	NON-FUNCTIONAL REQUIREMENTS	5
+
 3.2.1	User Interface Requirements	5
+
 3.2.2	Usability	5 
+
 3.2.3	Performance	6 
+
 3.2.6	Security	8 
 
 Melba Hysa
+
 2.3	ASSUMPTIONS	3
+
 2.4	CONSTRAINTS	3
+
 3.2.4	Manageability/Maintainability	6
 
 Fadile Gurra
+
 1.	EXECUTIVE SUMMARY	3 
+
 1.1	PROJECT OVERVIEW	3 
+
 1.2	PURPOSE AND SCOPE OF THIS SPECIFICATION	3
+
 2.	PRODUCT/SERVICE DESCRIPTION	3 
+
 3.2.8	Standards Compliance	8
 
 **21.03.2018**
