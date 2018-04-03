@@ -3,31 +3,19 @@
 For this week we had to complete a part of documentation of our project.
 My individual task given this week was:
 
-Identifying and analysing the Nonfunctional requirements for this software.
-NON FUNCTIONAL REQUIREMENTS
- 
- Product Requirements 
+Identifying and analysing mainly the Nonfunctional requirements for this software.
+2.5	DEPENDENCIES
 
-1) User Interface Requirements 
-2) Learnability 
-3) Acessability 
-4) Memorability 
-5) Performance 
-6) Capacity 
+3.2	NON-FUNCTIONAL REQUIREMENTS
 
-Organizational Requirements
+3.2.1	User Interface Requirements
 
-1) Availability 
-2) Latency 
-3) Monitoring 
-4) Maintainance 
-6) Operations 
+3.2.2	Usability
 
-External Requirements 
+3.2.3	Performance
 
-1) SECURITY 
-2) Protection 
-3) Authorization and Authentication
+3.2.6	Security
+
 
 
 
