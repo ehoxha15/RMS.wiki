@@ -1,7 +1,7 @@
-**03.04.2018**
+**04.04.2018**
 
-For this week we decided to learn jquery mobile as a group and discuss with each other for every thing that we do not understand.
-Andel was given the tasks as below:
+For this week we decided to learn jquery mobile as a group and discuss with each other for every thing that we do not understand. We decided to use www.jquerymobile.com as a learning page.
+Andel was given extra tasks as below:
 * User Scenarios
 * Creating diagrams that explain the workflow in the restaurant, based on schemes drawn earlier.
 
