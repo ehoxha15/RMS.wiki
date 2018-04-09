@@ -1,3 +1,11 @@
+**03.04.2018**
+
+For this week we decided to learn jquery mobile as a group and discuss with each other for every thing that we do not understand.
+Andel was given the tasks as below:
+* User Scenarios
+* Creating diagrams that explain the workflow in the restaurant, based on schemes drawn earlier.
+
+
 **28.03.2018**
 During this week, together as a group we designed the application, how each page is going to look. We all agreed on the schemes uploaded in the schemes folder.
 
