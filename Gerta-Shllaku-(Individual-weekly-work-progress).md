@@ -1,3 +1,10 @@
+04/04/2018
+
+My task for this week was learning the jQuery mobile programming language using www.jQuerymobile.com as a tutorial page.
+
+
+
+
 28/03/2018
 
 For this week we had to complete a part of documentation of our project.
