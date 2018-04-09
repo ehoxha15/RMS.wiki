@@ -1,3 +1,12 @@
+03/04/2018
+
+My individual task given this week was:
+
+- User Scenarios
+
+- Creating diagrams that explain the workflow in the restaurant, based on schemes drawn earlier.
+
+
 28/03/2018
 
 My individual task given this week was:
