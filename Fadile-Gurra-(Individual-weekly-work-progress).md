@@ -1,3 +1,12 @@
+04/04/2018
+
+My individual task assigned for this week was:
+
+1. Learning the jquery mobile programming language using  www.jquerymobile.com as a learning page.
+
+
+
+
 28/03/2018
 
 During this week we had to finish a part of the documentation of restaurant management system.So we divided the pages that belongs to everyone 
