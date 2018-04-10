@@ -1,3 +1,8 @@
+04/04/2018
+
+During this week I was learning the jQuery mobile programming language using www.jQuerymobile.com as a tutorial page.
+
+
 28/03/2018
 
 During this week I was the recorder of the week’s meeting. I was very attentive, and I tried to capture everything and write it in the report.
