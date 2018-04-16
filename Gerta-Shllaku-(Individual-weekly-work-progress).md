@@ -13,9 +13,17 @@ To check each others tasks if anything need to be improved.
 
 
 
+
+
+
+
+
 04/04/2018
 
 My task for this week was learning the jQuery mobile programming language using www.jQuerymobile.com as a tutorial page.
+
+
+
 
 
 
@@ -52,6 +60,12 @@ Identifying and analysing mainly the Nonfunctional requirements for this softwar
 
 
 
+
+
+
+
+
+
 21/03/2018
 
 
@@ -59,6 +73,9 @@ For this week we met a manager of a restaurant here in Tirana and we introduced 
 He seemed very collaborative to answer to our interview questions and help us understand better how tasks inside a restaurant are organised.
 Together with my group friends we asked manager about the food menu, about all the important tools used in restaurant,
 about the staff organisation, about everything. Based on this interview,we have made improvements in databases in accordance with the information taken from the restaurant manager.
+
+
+
 
 
 
