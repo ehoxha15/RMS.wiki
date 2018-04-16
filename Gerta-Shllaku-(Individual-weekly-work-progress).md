@@ -1,6 +1,21 @@
+
+11/04/2018
+
+During this week my task assigned was :
+
+To review and edit the document that we had submitted as professor required.
+
+To check each others tasks if anything need to be improved.
+
+
+
+
+
 04/04/2018
 
 My task for this week was learning the jQuery mobile programming language using www.jQuerymobile.com as a tutorial page.
+
+
 
 
 
