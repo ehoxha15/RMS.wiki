@@ -1,3 +1,12 @@
+11/04/2018
+
+My individual task given this week was:
+
+- Improving/Adding other functional requirements in the Requirements Draft.
+
+- Extension of user scenarios I created last week. There are about 24 scenarios in our web application.  
+
+
 03/04/2018
 
 My individual task given this week was:
