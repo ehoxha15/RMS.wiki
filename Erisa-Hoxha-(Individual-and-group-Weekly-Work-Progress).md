@@ -1,3 +1,13 @@
+**11.04.2018**
+
+For this week we had to review our requirements document. We decided that everyone should be responsible for its part. 
+The tasks for each member were specified in the last week meeting. 
+Also for this week we had to create user scenarios, use cases and review the sketches uploaded last week. 
+I was resposible for the use cases.
+Andel was responsible for the user scenarios.
+At the end of the week, we all had to check each others work before uploading it on github page. 
+
+
 **04.04.2018**
 
 For this week we decided to learn jquery mobile as a group and discuss with each other for every thing that we do not understand. We decided to use www.jquerymobile.com as a learning page.
