@@ -3,8 +3,11 @@
 For this week we had to review our requirements document. We decided that everyone should be responsible for its part. 
 The tasks for each member were specified in the last week meeting. 
 Also for this week we had to create user scenarios, use cases and review the sketches uploaded last week. 
+
 I was resposible for the use cases.
+
 Andel was responsible for the user scenarios.
+
 At the end of the week, we all had to check each others work before uploading it on github page. 
 
 
