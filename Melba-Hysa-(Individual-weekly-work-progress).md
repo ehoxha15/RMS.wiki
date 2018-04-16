@@ -1,3 +1,11 @@
+11/04/2018
+
+
+During this week I was assigned to :
+•	Recheck and update the requirements I had submitted before
+•	To work on the front page of our RMS with Fadile.
+
+
 04/04/2018
 
 During this week I was learning the jQuery mobile programming language using www.jQuerymobile.com as a tutorial page.
