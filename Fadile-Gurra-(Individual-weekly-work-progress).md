@@ -3,9 +3,9 @@
 
 During this week my individual task assigned was :
 
-1. To have a better look on the document that we had submitted 
+ 1. To have a better look on the document that we had submitted 
 
-2.To deal with the main page of the restaurant.
+ 2. To deal with the main page of the restaurant.
 
 All week long I have been working on this 2 things 
 
