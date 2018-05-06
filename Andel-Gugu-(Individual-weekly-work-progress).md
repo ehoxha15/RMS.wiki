@@ -1,3 +1,15 @@
+2/05/2018
+
+My individual task given this week was:
+
+Design of partial Class Diagram as well as ER Diagram and Component Diagram.
+
+
+18/04/2018
+
+I decided to implement Ordering Process during the code development phase.
+
+
 11/04/2018
 
 My individual task given this week was:
