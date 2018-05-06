@@ -1,3 +1,19 @@
+02/05/2018
+
+My individual task given this week was:
+
+To create state diagrams.
+
+To draw the state diagrams in draw.io application
+
+
+
+
+
+
+
+
+
 
 11/04/2018
 
