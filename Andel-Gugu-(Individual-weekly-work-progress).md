@@ -2,7 +2,7 @@
 
 My individual task given this week was:
 
-Design of partial Class Diagram as well as ER Diagram and Component Diagram.
+- Design of partial Class Diagram as well as ER Diagram and Component Diagram.
 
 
 18/04/2018
