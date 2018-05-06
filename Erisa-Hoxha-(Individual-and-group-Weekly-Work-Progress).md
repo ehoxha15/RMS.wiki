@@ -1,3 +1,20 @@
+**02.05.2018**
+
+For this week:
+-I am responsible to make two classes from the class diagram and draw them in draw.io application. Also I have to draw the ER diagrams and component diagrams
+-Andel is responsible to make two classes from the class diagram and create the ER diagram and component diagram
+-Fadile has to find a logo for the project
+-Gerta is responsible for the state diagrams-to create and draw them in draw.io application
+-Melba has to make the changes on the diagrams uploaded before (changes were discussed in the group meeting)
+
+
+
+**Week 7**
+
+Midterms week, no meetings, nothing done for this week.
+
+
+
 **18.04.2018**
 
 For this week our only task was to review the whole requirements document so everyone know what is going on with every topic of the documentation. Thoughts will be discussed on the group chat on "WhatsApp" if any of the group has a new idea. 
