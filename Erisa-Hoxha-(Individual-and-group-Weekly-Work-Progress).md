@@ -12,6 +12,8 @@ For this week:
 
 * -Melba has to make the changes on the diagrams uploaded before (changes were discussed in the group meeting)
 
+* -I am responsible to add the new elements on the requirements document and upload it on github page
+
 
 
 **Week 7**
