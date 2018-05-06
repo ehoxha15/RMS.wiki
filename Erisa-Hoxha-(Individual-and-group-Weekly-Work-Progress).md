@@ -1,3 +1,9 @@
+**18.04.2018**
+
+For this week our only task was to review the whole requirements document so everyone know what is going on with every topic of the documentation. Thoughts will be discussed on the group chat on "WhatsApp" if any of the group has a new idea. 
+
+
+
 **11.04.2018**
 
 For this week we had to review our requirements document. We decided that everyone should be responsible for its part. 
