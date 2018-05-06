@@ -1,11 +1,16 @@
 **02.05.2018**
 
 For this week:
--I am responsible to make two classes from the class diagram and draw them in draw.io application. Also I have to draw the ER diagrams and component diagrams
--Andel is responsible to make two classes from the class diagram and create the ER diagram and component diagram
--Fadile has to find a logo for the project
--Gerta is responsible for the state diagrams-to create and draw them in draw.io application
--Melba has to make the changes on the diagrams uploaded before (changes were discussed in the group meeting)
+
+* -I am responsible to make two classes from the class diagram and draw them in draw.io application. Also I have to draw the ER diagrams and component diagrams
+
+* -Andel is responsible to make two classes from the class diagram and create the ER diagram and component diagram
+
+* -Fadile has to find a logo for the project
+
+* -Gerta is responsible for the state diagrams-to create and draw them in draw.io application
+
+* -Melba has to make the changes on the diagrams uploaded before (changes were discussed in the group meeting)
 
 
 
