@@ -1,3 +1,17 @@
+02/05/2015
+
+My individual work given for this week was:
+
+1.To find the logo of the application
+
+
+
+
+
+
+
+
+
 
 16/04/2018
 
