@@ -1,3 +1,19 @@
+02/05/2018
+
+
+
+My task for this week was:
+
+•	Make changes to the activity diagrams and redrawing all of them in draw.io.
+
+
+
+
+MIDTERM WEEK
+
+
+
+
 11/04/2018
 
 
