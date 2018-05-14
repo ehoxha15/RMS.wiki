@@ -1,3 +1,16 @@
+8/05/2018
+
+My individual task given this week was designing diagrams, such as:
+
+- Swimlane Diagrams
+
+- ER Diagram (with Erisa)
+
+- State Diagrams
+
+- Sequence/Collaboration Diagrams
+
+
 2/05/2018
 
 My individual task given this week was:
