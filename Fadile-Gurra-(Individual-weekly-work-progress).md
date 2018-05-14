@@ -1,3 +1,19 @@
+08/05/2018
+
+My individual task given for this week was:
+
+1. To draw some of the diagrams on the draw.io application.
+
+
+
+
+
+
+
+
+
+
+
 02/05/2018
 
 My individual work given for this week was:
