@@ -1,3 +1,11 @@
+08/05/2018
+
+
+This week I was given the task to work on the design of the home page .
+
+
+
+
 02/05/2018
 
 
