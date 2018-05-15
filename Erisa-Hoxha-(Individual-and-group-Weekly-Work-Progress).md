@@ -1,3 +1,17 @@
+**08.05.2018**
+
+For this week:
+
+-I was responsible to create Data Flow Diagram and implement classes on php
+
+-Andel was responsible to create State Diagrams, Swimlane, Sequence, Collaboration Diagrams and together with me 
+created ER Diagram
+
+-Gerta and Fadile will draw these diagrams in draw.io
+
+-Melba will work on the design on the first page.
+
+
 **02.05.2018**
 
 For this week:
