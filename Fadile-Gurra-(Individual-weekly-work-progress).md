@@ -1,3 +1,14 @@
+20/05/2018
+
+My individual task assigned for this week was:
+
+      1. To find some photos about the dishes used in restaurant.
+
+
+
+
+
+
 08/05/2018
 
 My individual task given for this week was:
