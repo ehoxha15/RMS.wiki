@@ -2,7 +2,7 @@
 
 My individual task assigned for this week was:
 
-      1. To find some photos about the dishes used in restaurant.
+    1. To find some photos about the dishes used in restaurant.
 
 
 
