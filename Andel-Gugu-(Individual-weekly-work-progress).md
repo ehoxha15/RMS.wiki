@@ -1,3 +1,13 @@
+15/05/2018
+
+My individual task given this week was designing diagrams, such as:
+
+- Improvement of the state diagrams
+
+- Code implementation
+
+
+
 8/05/2018
 
 My individual task given this week was designing diagrams, such as:
