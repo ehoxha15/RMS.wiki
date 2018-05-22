@@ -1,8 +1,36 @@
+15/05/2018
+
+My individual task given this week was designing diagrams, such as:
+
+Improvement of the Collaboration diagrams,Component Diagram, Activity Diagrams.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 08/05/2018
 
 My individual task given this week was:
 
 To draw some of the diagrams on the draw.io.
+
+
+
+
+
+
 
 
 
@@ -16,6 +44,16 @@ My individual task given this week was:
 To create state diagrams.
 
 To draw the state diagrams in draw.io application
+
+
+
+
+
+
+
+
+
+
 
 
 
