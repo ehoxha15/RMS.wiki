@@ -1,3 +1,22 @@
+** 15.05.2018**
+
+For this week we had to fix our diagrams and go on with the code part.
+
+* I is responsible for the code part.
+
+* Andel is also responsible for the code part and designing of the
+class Diagram.
+
+* Fadile is responsible to find the photos about dishes used in
+restaurant.
+
+* Gerta has to fix Activity diagrams, Collaboration diagrams, Component diagrams and
+Deployment diagrams using draw.io.
+
+* Melba is responsible for the design part .
+
+
+
 **08.05.2018**
 
 For this week:
