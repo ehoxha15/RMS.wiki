@@ -1,3 +1,12 @@
+20/05/2018
+
+
+
+My individual task for this week was to handle the design of index page using html, css and javascript.
+
+
+
+
 08/05/2018
 
 
