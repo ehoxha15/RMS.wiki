@@ -2,13 +2,9 @@
 
 My individual tasks given this week were:
 
-Validations
-Improvement of Deployment Diagram
-Detailed Design(Pages 6-10)
-
-
-  
-
+1. Validations
+2. Improvement of Deployment Diagram
+3. Detailed Design(Pages 6-10)
 
 
 
