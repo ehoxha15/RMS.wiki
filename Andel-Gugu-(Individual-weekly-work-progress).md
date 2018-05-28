@@ -1,3 +1,13 @@
+22/05/2018
+
+My individual tasks given this week were:
+
+- Continuation of code implementation. (Accountant,Tables,Waiter)
+
+- Object Diagrams
+
+
+
 15/05/2018
 
 My individual task given this week was designing diagrams, such as:
