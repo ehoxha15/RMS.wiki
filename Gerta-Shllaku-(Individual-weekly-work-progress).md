@@ -60,7 +60,9 @@ My individual task given this week was:
 
 Midterms Week
 
+
 **18/04/2018**
+
 My individual task given this week was:
 1. To review the whole requirement documents.
 
