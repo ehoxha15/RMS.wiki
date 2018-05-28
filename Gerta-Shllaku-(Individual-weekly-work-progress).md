@@ -1,10 +1,22 @@
-15/05/2018
+**22/05/2018**
+
+My individual tasks given this week were:
+
+1.Validations
+2.Improvement of Deployment Diagram
+3.Detailed Design(Pages 6-10)
+
+
+  
+
+
+
+
+**15/05/2018**
 
 My individual task given this week was designing diagrams, such as:
-
-Improvement of the Collaboration diagrams,Component Diagram, Activity Diagrams.
-
-
+1. Creation of Deployment Diagram.
+2. Improvement of the Collaboration Diagrams,Component Diagram, Activity Diagrams.
 
 
 
@@ -20,30 +32,13 @@ Improvement of the Collaboration diagrams,Component Diagram, Activity Diagrams.
 
 
 
-08/05/2018
-
-My individual task given this week was:
-
-To draw some of the diagrams on the draw.io.
 
 
-
-
-
-
-
-
-
-
-
-
-02/05/2018
+**08/05/2018**
 
 My individual task given this week was:
 
-To create state diagrams.
-
-To draw the state diagrams in draw.io application
+1. To draw some of the diagrams on the draw.io.
 
 
 
@@ -56,6 +51,13 @@ To draw the state diagrams in draw.io application
 
 
 
+**02/05/2018**
+
+My individual task given this week was:
+
+1. To create State Diagrams.
+
+2. To draw the state diagrams in draw.io application
 
 
 
@@ -64,28 +66,25 @@ To draw the state diagrams in draw.io application
 
 
 
-11/04/2018
+
+
+
+
+
+
+
+
+
+
+
+
+**11/04/2018**
 
 During this week my task assigned was :
 
-To review and edit the document that we had submitted as professor required.
+1. To review and edit the document that we had submitted as professor required.
 
-To check each others tasks if anything need to be improved.
-
-
-
-
-
-
-
-
-
-
-
-
-04/04/2018
-
-My task for this week was learning the jQuery mobile programming language using www.jQuerymobile.com as a tutorial page.
+2. To check each others tasks if anything need to be improved.
 
 
 
@@ -98,7 +97,23 @@ My task for this week was learning the jQuery mobile programming language using 
 
 
 
-28/03/2018
+**04/04/2018**
+
+My task for this week was 
+1. Learning the jQuery mobile programming language using www.jQuerymobile.com as a tutorial page.
+
+
+
+
+
+
+
+
+
+
+
+
+**28/03/2018**
 
 For this week we had to complete a part of documentation of our project.
 My individual task given this week was:
@@ -131,7 +146,7 @@ Identifying and analysing mainly the Nonfunctional requirements for this softwar
 
 
 
-21/03/2018
+**21/03/2018**
 
 
 For this week we met a manager of a restaurant here in Tirana and we introduced him to our project idea. 
@@ -147,7 +162,7 @@ about the staff organisation, about everything. Based on this interview,we have 
 
 
 
-14/03/2018
+**14/03/2018**
 
 On the first week of the project we discussed and decided as a team that our project's topic would be 
 "Restaurant Management System".Our project is a web application that facilitates the activity inside a restaurant. 
