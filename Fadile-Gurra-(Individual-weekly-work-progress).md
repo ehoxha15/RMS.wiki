@@ -1,4 +1,19 @@
-20/05/2018
+22/05/2015
+
+My individual task given for this week were:
+
+1. Provided photos(suppliers,people)
+
+2. Databaze popullation.
+
+3. Detailed design (pages 1-5).
+
+
+
+
+
+
+15/05/2018
 
 My individual task assigned for this week was:
 
