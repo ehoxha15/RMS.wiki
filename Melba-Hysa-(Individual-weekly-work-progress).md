@@ -1,4 +1,17 @@
-20/05/2018
+22/05/2018
+
+
+
+This week I was given the task to :
+
+
+
+1. Design the Accountant, Admin and Table pages.
+2. Detailed design (pages 16-19)
+
+
+
+15/05/2018
 
 
 
