@@ -1,8 +1,29 @@
+**22.02.2018**
+
+In this week we had to review some of the diagrams. Also this week we had to create a detailed design and then start implementing the code. 
+
+After the detailed design one was charged to find some photos to use in the project.
+
+Duties for this week were as below:
+
+* I was responsible for the code part (admin page and chef page)and creation of the SPM diagrams
+
+* Andel was responsible for the code part (accountant, waiter and table) and creation of the `object diagrams` and SPM diagrams
+
+* Fadile was responsible to find some photos that will be used in the project and population of the database
+
+* Gerta was responsible for the validations in some forms used in the project and improve `deployment diagram`
+
+* Melba was responsible for the design of the project
+
+ Everyone had to work on the detailed design. 
+
+
 **15.05.2018**
 
 For this week we had to fix our diagrams and go on with the code part.
 
-* I is responsible for the code part.
+* I was responsible for the code part.
 
 * Andel is also responsible for the code part and designing of the
 class Diagram.
