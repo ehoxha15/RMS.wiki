@@ -9,6 +9,7 @@ Also I have to finish the requirements documentation.
 
 
 
+
 **22.05.2018**
 
 In this week we had to review some of the diagrams. Also this week we had to create a detailed design and then start implementing the code. 
