@@ -1,4 +1,15 @@
-**22.02.2018**
+**29.05.2018**
+
+At the beginning of this week most of the coding part was completed. So the tasks for this week are to finish the whole code and then test it.
+
+Me and Andel are responsible for the coding part.
+Other member Gerta, Fadile, Melba are responsible to test the application.
+
+Also I have to finish the requirements documentation. 
+
+
+
+**22.05.2018**
 
 In this week we had to review some of the diagrams. Also this week we had to create a detailed design and then start implementing the code. 
 
