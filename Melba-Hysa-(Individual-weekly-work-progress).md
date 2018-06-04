@@ -1,3 +1,12 @@
+29/05/2018
+
+
+
+As this was the last week of the project I was assigned to run some tests on our project, and find anything that doesn't work as it was meant to.
+
+
+
+
 22/05/2018
 
 
