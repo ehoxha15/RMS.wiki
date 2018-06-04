@@ -1,10 +1,18 @@
+29/05/2018
+
+My individual tasks given this week were:
+
+- Finishing and uploading the application in the server.
+
+
+
 22/05/2018
 
 My individual tasks given this week were:
 
 - Continuation of code implementation. (Accountant,Tables,Waiter)
 
-- Object Diagrams
+- Object/Component Diagrams
 
 
 
