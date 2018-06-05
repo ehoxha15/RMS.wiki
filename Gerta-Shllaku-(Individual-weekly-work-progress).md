@@ -1,3 +1,14 @@
+**29/05/2018**
+
+My individual tasks given this week were:
+
+1. Finishing and testing the application.
+
+
+
+
+
+
 **22/05/2018**
 
 My individual tasks given this week were:
